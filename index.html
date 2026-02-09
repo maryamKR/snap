@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Snap</title>
+  <link rel="icon" type="image/x-icon" href="/assets/favicon-32x32.png">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <nav>
+      <!-- logo -->
+      <figure>
+        <img src="assets/logo.svg" alt="">
+      </figure>
+      <!-- hambuger -->
+      <div id="hamburger" class="hamburger">
+        <figure>
+          <img src="assets/icon-menu.svg" alt="">
+        </figure>
+      </div>
+
+      <!-- navbar -->
+      <div id="navbar" class="navbar">
+        <div class="flex">
+          <!-- icon close menu -->
+          <figure class="close" id="close">
+            <img src="assets/icon-close-menu.svg" alt="">
+          </figure>
+          <ul class="navbar_l_nav">
+            <li class="nav_link drop_down first_dropDown" id="dropDown"><a href="#">features</a>
+              <figure>
+                <img id="arrow1" src="assets/icon-arrow-down.svg" alt="">
+              </figure>
+              <!-- feature's dropdown -->
+              <ul class="dropDown_content" id="dropDown_content1">
+                <li class="dropDown_link">
+                  <figure><img src="assets/icon-todo.svg" alt=""></figure>
+                  <a href="#">todo list</a>
+                </li>
+                <li class="dropDown_link">
+                  <figure><img src="assets/icon-calendar.svg" alt=""></figure>
+                  <a href="#">calendar</a>
+                </li>
+                <li class="dropDown_link">
+                  <figure><img src="assets/icon-reminders.svg" alt=""></figure>
+                  <a href="#">reminders</a>
+                </li>
+                <li class="dropDown_link">
+                  <figure><img src="assets/icon-planning.svg" alt=""></figure>
+                  <a href="#">planing</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav_link drop_down second_dropDown" id="dropDown2"><a href="#">company</a>
+              <figure>
+                <img id="arrow2" src="assets/icon-arrow-down.svg" alt="">
+              </figure>
+              <!-- compony's drop down -->
+              <ul class="dropDown_content" id="dropDown_content2">
+                <li class="dropDown_link"><a href="">history</a></li>
+                <li class="dropDown_link"><a href="">ou team</a></li>
+                <li class="dropDown_link"><a href="">blog</a></li>
+              </ul>
+            </li>
+            <li class="nav_link"><a href="#">careers</a></li>
+            <li class="nav_link"><a href="#">about</a></li>
+          </ul>
+
+          <ul class="navbar_r_nav l_auto">
+            <li class="nav_link"><a href="#">login</a></li>
+            <li class="nav_link btn_link"><a href="#">register</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="overlay" class="overlay"></div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="wrapper">
+          <!-- text -->
+          <div class="hero_text">
+            <div class="content_text">
+              <h1>Make remote work</h1>
+              <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch
+                productivity soar.</p>
+              <button class="hover">Learn more</button>
+            </div>
+            <div class="content_logos">
+              <figure><img src="assets/client-databiz.svg" alt=""></figure>
+              <figure><img src="assets/client-audiophile.svg" alt=""></figure>
+              <figure><img src="assets/client-meet.svg" alt=""></figure>
+              <figure><img src="assets/client-maker.svg" alt=""></figure>
+            </div>
+          </div>
+          <!-- image -->
+          <div class="hero_img">
+            <figure>
+              <img class="hero_desktop" src="assets/image-hero-desktop.png" alt="">
+              <img class="hero_mobile" src="assets/image-hero-mobile.png" alt="">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
